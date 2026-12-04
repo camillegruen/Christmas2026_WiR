@@ -112,7 +112,7 @@ pub fn dispatch_sleigh(sleigh: Sleigh) -> String {
 }
 
 /// Hand the one-and-only sleigh key to someone new, and give it back.
-pub fn hand_over_key(key: SleighKey, new_holder: &str) -> SleighKey {
+pub fn hand_over_key(_key: SleighKey, new_holder: &str) -> SleighKey {
     SleighKey {
         holder: new_holder.to_string(),
     }

@@ -1,0 +1,21 @@
+---
+name: PR Validation Reusable Workflow
+on:
+  workflow_call:
+    inputs:
+      validate-title:
+        description: Validate PR title with semantic-pull-request
+        type: boolean
+        required: false
+        default: true
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  validate-title:
+    name: Validate PR title
+    runs-on: ubuntu-latest
+    steps:
+      - uses: amannn/action-semantic-pull-request@48f256284bd46cdaab1048c3721360e808335d50  # v6.1.1
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

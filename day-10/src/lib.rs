@@ -172,5 +172,7 @@ pub fn sign_off<'a>(letter: &'a str) -> Option<SignOff<'a>> {
 
 /// The town from the letter, or `unknown` if there isn't one.
 pub fn town_or<'a>(letter: &'a str, unknown: &'a str) -> &'a str {
-    sign_off(letter).map(|signed| signed.town).unwrap_or(unknown)
+    sign_off(letter)
+        .map(|signed| signed.town)
+        .unwrap_or(unknown)
 }

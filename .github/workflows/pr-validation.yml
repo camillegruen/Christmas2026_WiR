@@ -1,5 +1,5 @@
+---
 name: PR Validation Reusable Workflow
-
 on:
   workflow_call:
     inputs:
@@ -8,11 +8,9 @@ on:
         type: boolean
         required: false
         default: true
-
 permissions:
   contents: read
   pull-requests: read
-
 jobs:
   validate-title:
     name: Validate PR title
